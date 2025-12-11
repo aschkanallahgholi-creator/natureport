@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "terms": "Terms & Condition",
+    "about": "About",
+    "blog": "Blog",
+    "signup": "Signup",
+    "login": "Login"
+  },
+  "hero": {
+    "dev": "Project Dev",
+    "company": "Company",
+    "title_main": "We create Trust in",
+    "title_sub": "Ecosystem Services",
+    "desc": "The first unified marketplace for environmental certificates with satellite verification and blockchain transparency. Build real impact, not promises.",
+    "btn_req": "Request Early Access",
+    "btn_demo": "Watch Demo",
+    "stats": {
+      "trans_val": "Value of traded transactions",
+      "cov_label": "Spatial data coverage",
+      "vol": "Volume",
+      "delivery": "Scheduling timely delivery of certificates",
+      "cov_proj": "Spatial data coverage of projects",
+      "valid_time": "Average validation time",
+      "partners": "Approved project and partner",
+      "impact_title": "Real impact on the environment",
+      "impact_desc": "Register projects, trade verified certificates."
+    }
+  },
+  "features": {
+    "pill_badge": "Why Choose NaturePort?",
+    "title": "Powered by Innovation",
+    "description": "Our platform combines cutting-edge blockchain technology with satellite monitoring to create the most trustworthy ecosystem services marketplace in the world.",
+    "cards": {
+      "marketplace": {
+        "title": "Global Marketplace",
+        "desc": "Access a worldwide marketplace of verified CO2 certificates, biodiversity credits, and other ecosystem services."
+      },
+      "satellite": {
+        "title": "Satellite Monitoring",
+        "desc": "Real-time satellite verification ensures the authenticity and progress of all registered environmental projects."
+      },
+      "compensation": {
+        "title": "Verified Compensation",
+        "desc": "Generate internationally recognized compensation certificates by burning tokens assigned to your projects."
+      },
+      "registration": {
+        "title": "Project Registration",
+        "desc": "Register your environmental projects with ease. Our platform automatically validates and tokenizes your ecosystem services."
+      },
+      "income": {
+        "title": "Income Tracking",
+        "desc": "Monitor your revenue streams in real-time with comprehensive analytics and automated payment processing."
+      },
+      "monitoring": {
+        "title": "Project Monitoring",
+        "desc": "Keep track of your projects with our internationally approved monitoring services."
+      }
+    }
+  },
+  "contact": {
+    "title_highlight": "Stay Updated",
+    "title_rest": "on Our Progress",
+    "desc": "We're building the future of ecosystem services. Join our community to get updates on our development progress and be the first to know when we launch.",
+    "btn_contact": "Contact Us",
+    "btn_subscribe": "Subscribe for Updates"
+  },
+  "partners": {
+    "title": "Our Partners & Supporters",
+    "desc": "We're building partnerships with industry leaders, research institutions, and environmental organizations to create the most trusted ecosystem services marketplace."
+  },
+  "footer": {
+    "tagline": "Your gateway to verified ecosystem services. Building trust through blockchain technology and satellite monitoring.",
+    "contact": {
+      "address": "Hamburg, Germany",
+      "email": "info@natureport.eu",
+      "phone": "+49 (0) 30 123 456 789"
+    },
+    "columns": {
+      "product": {
+        "title": "Product",
+        "benefits": "Benefits",
+        "pricing": "Pricing",
+        "docs": "Documentation"
+      },
+      "company": {
+        "title": "Company",
+        "about": "About Us",
+        "careers": "Careers",
+        "press": "Press",
+        "partners": "Partners",
+        "contact": "Contact"
+      },
+      "legal": {
+        "title": "Legal & Compliance",
+        "imprint": "Imprint (Impressum)",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service"
+      },
+      "legal_pages": {
+        "imprint_title": "Imprint",
+        "privacy_title": "Privacy Policy",
+        "terms_title": "Terms of Service"
+      }
+    },
+    "bottom": {
+      "rights": "© 2025 NaturePort GmbH. All rights reserved.",
+      "vat": "EU VAT ID: DE123456789",
+      "hrb": "HRB 12345 B"
+    },
+    "disclaimer": "This website complies with EU regulations including GDPR, ePrivacy Directive, and Digital Services Act. We are committed to protecting your privacy and ensuring transparent data processing. For questions regarding data protection, please contact our Data Protection Officer at dpo@natureport.eu"
+  },
+  "onboarding": {
+    "title": "Project Developer Registration",
+    "subtitle": "Complete your company profile to start listing climate projects.",
+    "steps": {
+      "basics": "Company Details",
+      "contact": "Contact & Social",
+      "media": "Media & Bio",
+      "preview": "Preview"
+    },
+    "labels": {
+      "company_name": "Company Name",
+      "legal_form": "Legal Form (e.g. GmbH, LLC)",
+      "tax_id": "Tax ID / VAT ID (KYC)",
+      "street": "Street",
+      "city": "City",
+      "zip": "ZIP Code",
+      "country": "Country",
+      "website": "Website",
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "description": "Company Description",
+      "video_url": "Image Video URL (YouTube/Vimeo)",
+      "verify_kyc": "Verify ID"
+    },
+    "placeholders": {
+      "tax_id": "DE123456789",
+      "website": "https://example.com",
+      "video_url": "https://youtube.com/watch?v=..."
+    },
+    "buttons": {
+      "next": "Next Step",
+      "back": "Back",
+      "submit": "Submit Profile",
+      "verify": "Verify",
+      "verified": "Verified"
+    },
+    "alerts": {
+      "kyc_failed": "Verification failed. Please check your Tax ID (must start with DE for demo).",
+      "kyc_success": "Identity verified successfully.",
+      "fill_required": "Please fill in all required fields."
+    }
+  }
+}

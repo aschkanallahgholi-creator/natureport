@@ -1,0 +1,252 @@
+/* --- NATUREPORT FINAL CSS (Clean Split Layout) --- */
+/* Funktioniert zusammen mit der angepassten login.ftl & register.ftl */
+
+/* 1. RESET & LAYOUT */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #000000; /* Tiefschwarz */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #ffffff;
+    overflow: hidden; /* Keine Scrollbars auf Desktop */
+}
+
+/* Flexbox Container für Split Screen */
+.login-pf-page {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* 2. LINKE SPALTE (FORMULAR) */
+.login-container {
+    width: 550px;
+    height: 100%;
+    background: #000000;
+    padding: 0 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 10;
+    box-shadow: 10px 0 40px rgba(0,0,0,0.8);
+    flex-shrink: 0; /* Darf nicht kleiner werden */
+    box-sizing: border-box;
+}
+
+/* Logo & Typografie */
+.brand-logo {
+    margin-bottom: 40px;
+    /* Das SVG wird direkt im HTML gesteuert, keine CSS regeln nötig */
+}
+
+h1 {
+    font-size: 32px;
+    margin: 0 0 10px 0;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: #a1a1aa; /* Zinc-400 */
+    margin-bottom: 35px;
+    font-size: 16px;
+    margin-top: 0;
+}
+
+/* 3. INPUT FELDER (Der "Cut Border" Effekt) */
+.input-wrapper {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.custom-input {
+    width: 100%;
+    height: 52px;
+    background: transparent;
+    border: 1px solid #52525b; /* Dunkles Grau */
+    border-radius: 99px; /* Pill Shape */
+    padding: 0 20px;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* LABEL Styling */
+.custom-label {
+    position: absolute;
+    left: 20px;
+    top: 16px; /* Startposition (vertikal mittig im Feld) */
+    color: #a1a1aa;
+    font-size: 16px;
+    pointer-events: none; /* Klicks gehen durch */
+    transition: 0.2s ease all;
+    padding: 0 5px;
+    background: transparent;
+    line-height: 1;
+}
+
+/* DER LABEL TRICK:
+   Wenn Input Fokus hat ODER Text drin ist (placeholder-shown ist false),
+   wandert das Label nach oben auf den Rand. */
+.custom-input:focus,
+.custom-input:not(:placeholder-shown) {
+    border-color: #00CC36;
+}
+
+.custom-input:focus + .custom-label,
+.custom-input:not(:placeholder-shown) + .custom-label {
+    top: -8px; /* Exakt auf den Rand schieben */
+    font-size: 12px;
+    color: #00CC36; /* Grün */
+    background: #000000; /* Schwarz überdeckt die Linie */
+    z-index: 2;
+    font-weight: 600;
+}
+
+/* FEHLER ZUSTÄNDE (Rot) - Wichtig für Validierung */
+.custom-input.error {
+    border-color: #ef4444 !important;
+}
+.custom-input.error:focus {
+    box-shadow: 0 0 0 1px #ef4444 !important;
+    border-color: #ef4444 !important;
+}
+.custom-input.error + .custom-label {
+    color: #ef4444 !important;
+}
+
+/* 4. BUTTONS */
+.btn-submit {
+    width: 100%;
+    height: 52px;
+    background: #00CC36; /* NaturePort Grün */
+    border: none;
+    border-radius: 99px;
+    color: #000000;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.1s, background-color 0.2s;
+}
+.btn-submit:hover {
+    background: #00e63d;
+    transform: scale(1.01);
+}
+
+/* 5. LINKS & OPTIONS */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #a1a1aa;
+    margin-bottom: 25px;
+}
+.form-options a {
+    color: #a1a1aa;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.form-options a:hover {
+    color: #00CC36;
+}
+
+/* Checkbox (Remember Me) */
+.checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+input[type="checkbox"] {
+    accent-color: #00CC36;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Register Link unten */
+.register-link {
+    margin-top: 25px;
+    text-align: center;
+    color: #a1a1aa;
+    font-size: 14px;
+}
+.register-link a {
+    color: #00CC36;
+    text-decoration: none;
+    font-weight: 600;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Keycloak Global Alerts (oben) */
+.alert-error {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 13px;
+    text-align: left;
+}
+
+/* 6. RECHTE SPALTE (BILD) */
+.image-container {
+    flex-grow: 1; /* Nimm den restlichen Platz */
+    background: url('../img/deer.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+
+/* Overlay für bessere Lesbarkeit (optional, sehr subtil) */
+.image-container::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 20%);
+    pointer-events: none;
+}
+
+/* Text auf dem Bild */
+.image-text {
+    position: absolute;
+    bottom: 80px;
+    left: 80px; /* Abstand zur linken schwarzen Box */
+    max-width: 600px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.9);
+    z-index: 20;
+}
+
+/* 7. MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+    body, html {
+        overflow: auto; /* Scrollen erlauben */
+    }
+    .login-pf-page {
+        flex-direction: column;
+        height: auto;
+    }
+    .login-container {
+        width: 100%;
+        padding: 40px 20px;
+        height: auto;
+        min-height: 100vh;
+    }
+    .image-container {
+        display: none; /* Bild auf Mobile ausblenden */
+    }
+}
